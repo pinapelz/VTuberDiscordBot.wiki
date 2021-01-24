@@ -3,4 +3,4 @@ The bot scrapes data from the [offical hololive schedule website](https://schedu
 
 Subscriber counts in a full !hlranking are also scraped from a third party website [Holotools](https://trackholo.live/en/) (with the exception of YAGOO). Subscriber counts from indexing using the !hl command are obtained via the offical YouTube API. This is done in order to not exceed the query quota. 
 
-Music commands are made using (lavaplayer)[https://github.com/sedmelluq/lavaplayer] all search results are obtained using offical Youtube API
+Music commands are made using [lavaplayer](https://github.com/sedmelluq/lavaplayer) all search results are obtained using offical Youtube API
